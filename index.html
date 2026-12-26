@@ -1,149 +1,27 @@
-
-<!DOCTYPE html>
-<html lang="bn">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#087443">
-<title>শিবপুর অনলাইন</title>
+<!doctype html><html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#087443"><title>শিবপুর অনলাইন</title>
 <style>
-*{box-sizing:border-box}
-body{margin:0;font-family:system-ui,"Noto Sans Bengali",sans-serif;background:#f2f6f3;color:#17221c}
-header{background:linear-gradient(135deg,#075c37,#07945b);color:white;padding:28px 18px}
-.wrap{max-width:900px;margin:auto}
-.brand{display:flex;align-items:center;gap:15px}
-.logo{width:65px;height:65px;border-radius:50%;background:white;color:#087443;display:grid;place-items:center;font-size:30px;font-weight:bold}
-h1{font-size:30px;margin:0}
-header p{margin:5px 0;color:#e0f5e9}
-nav{display:flex;gap:10px;flex-wrap:wrap;margin-top:25px}
-nav a{color:white;text-decoration:none;border:1px solid #ffffff80;padding:9px 16px;border-radius:25px}
-main{padding:22px 15px}
-.hero,.card,.notice{background:white;border-radius:20px;padding:23px;margin-bottom:18px}
-.hero h2{font-size:27px;margin:0 0 12px}
-.hero p{color:#68746c;line-height:1.9}
-.btn{display:inline-block;background:#087443;color:white;text-decoration:none;padding:12px 20px;border-radius:10px}
-.notice{background:#fff8e8;border-left:5px solid #e0aa32;border-radius:10px}
-h2.section{font-size:23px;margin:30px 0 15px}
-.card h3{margin:0 0 8px;font-size:19px}
-.card p{color:#68746c;line-height:1.8;margin:0}
-.tag{color:#087443;font-size:13px;font-weight:bold}
-footer{background:#073d29;color:white;text-align:center;padding:30px 15px;line-height:2}
-footer p{margin:5px}
-@media(min-width:650px){.news{display:grid;grid-template-columns:1fr 1fr;gap:15px}.news .card{margin:0}}
-</style>
-</head>
-<body>
-
-<header>
-<div class="wrap">
-<div class="brand">
-<div class="logo">শি</div>
-<div>
-<h1>শিবপুর অনলাইন</h1>
-<p>শিবপুর ইউনিয়নের খবর, তথ্য ও জনসাধারণের কথা</p>
-</div>
-</div>
-<nav>
-<a href="#home">হোম</a>
-<a href="#news">স্থানীয় খবর</a>
-<a href="#info">প্রয়োজনীয় তথ্য</a>
-<a href="#contact">যোগাযোগ</a>
-</nav>
-</div>
-</header>
-
-<main class="wrap" id="home">
-<section class="hero">
-<h2>আপনার এলাকার খবর,<br>আপনার হাতেই</h2>
-<p>শিবপুর ইউনিয়নের গুরুত্বপূর্ণ খবর, জনসচেতনতামূলক তথ্য, ছবি ও ভিডিও এক জায়গায় তুলে ধরার উন্মুক্ত প্ল্যাটফর্ম।</p>
-<a class="btn" href="#news">সর্বশেষ খবর দেখুন</a>
-</section>
-
-<div class="notice">
-<strong>নোটিশ:</strong> এখানে প্রকাশিত তথ্য যাচাই করে প্রকাশ করুন।
-</div>
-
-<h2 class="section" id="news">স্থানীয় খবর ও আপডেট</h2>
-<div class="news">
-<div class="card">
-<span class="tag">স্থানীয় সংবাদ</span>
-<h3>শিবপুর ইউনিয়নের খবর</h3>
-<p>এখানে এলাকার নতুন খবর ও গুরুত্বপূর্ণ আপডেট প্রকাশ করা হবে।</p>
-</div>
-<div class="card">
-<span class="tag">জনসচেতনতা</span>
-<h3>জনসাধারণের তথ্য</h3>
-<p>এলাকার মানুষের প্রয়োজনীয় তথ্য ও সচেতনতামূলক বার্তা।</p>
-</div>
-<div class="card">
-<span class="tag">ছবি ও ভিডিও</span>
-<h3>শিবপুরের বিভিন্ন দৃশ্য</h3>
-<p>এলাকার অনুষ্ঠান, সামাজিক কার্যক্রম ও গুরুত্বপূর্ণ ঘটনার ছবি ও ভিডিও।</p>
-</div>
-<div class="card">
-<span class="tag">বিশেষ প্রতিবেদন</span>
-<h3>মানুষের কথা</h3>
-<p>শিবপুরের মানুষের সমস্যা, সম্ভাবনা ও উন্নয়নের কথা তুলে ধরা হবে।</p>
-</div>
-</div>
-
-<h2 class="section" id="info">প্রয়োজনীয় তথ্য</h2>
-<div class="card">
-<h3>শিবপুর ইউনিয়ন</h3>
-<p>এখানে ইউনিয়নের প্রয়োজনীয় যোগাযোগ, সেবা ও জনসাধারণের তথ্য যুক্ত করা যাবে।</p>
-</div>
-
-<h2 class="section" id="contact">যোগাযোগ</h2>
-<div class="card">
-<h3>আপনার খবর আমাদের জানান</h3>
-<p>এলাকার কোনো গুরুত্বপূর্ণ ঘটনা, ছবি বা ভিডিও থাকলে পেজের মাধ্যমে যোগাযোগ করুন।</p>
-<p style="margin-top:15px">ফেসবুক পেজের লিংক এখানে যুক্ত করুন।</p>
-</div>
-</main>
-
-<footer>
-<strong>শিবপুর অনলাইন</strong>
-<p>শিবপুর ইউনিয়নের খবর, তথ্য ও জনসাধারণের কথা</p>
-<p>© ২০২৬ শিবপুর অনলাইন</p>
-</footer>
-
-</body>
-</html>
-,"Noto Sans Bengali",sans-serif;background:var(--paper);color:var(--ink);line-height:1.6}
-header{background:linear-gradient(120deg,#075b37,#0b8b52);color:#fff;padding:22px 16px 18px}
-.wrap{max-width:960px;margin:auto;padding:0 15px}.top{display:flex;align-items:center;gap:12px}
-.mark{width:48px;height:48px;border-radius:50%;background:#fff;color:var(--green);display:grid;place-items:center;font-size:25px;font-weight:800;border:3px solid #e8f5ed}
-h1{font-size:25px;margin:0}header p{margin:5px 0 0;color:#e6f5ec;font-size:14px}
-nav{display:flex;gap:9px;flex-wrap:wrap;margin-top:17px}nav a{color:#fff;text-decoration:none;border:1px solid #ffffff70;padding:6px 11px;border-radius:20px;font-size:13px}
-.hero{margin:18px 0;background:#fff;border-radius:16px;padding:22px;box-shadow:0 3px 14px #163b2610}.hero h2{margin:0 0 7px;font-size:21px}.hero p{margin:0;color:var(--muted)}
-.notice{margin:14px 0;background:#fff8e8;border-left:4px solid #e2a329;padding:12px 14px;border-radius:8px;font-size:14px}
-.section-title{font-size:19px;margin:22px 0 10px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:13px}
-.card{background:#fff;border-radius:13px;padding:16px;box-shadow:0 2px 10px #163b260c}.tag{display:inline-block;background:#e8f5ed;color:#087443;padding:3px 9px;border-radius:15px;font-size:12px}
-.card h3{font-size:17px;margin:9px 0 5px}.card p{font-size:14px;color:var(--muted);margin:0}
-.btn{display:inline-block;background:var(--green);color:white;text-decoration:none;padding:9px 13px;border-radius:8px;font-size:14px;margin:12px 8px 0 0}
-footer{margin-top:30px;background:#123c2a;color:#e5f2e9;padding:22px 0;font-size:13px}
-.small{font-size:12px;color:#c9dfd1}
-</style>
-</head>
-<body>
-<header><div class="wrap">
-<div class="top"><div class="mark">শি</div><div><h1>শিবপুর অনলাইন</h1><p>শিবপুর ইউনিয়নের খবর, তথ্য ও জনসাধারণের কথা</p></div></div>
-<nav><a href="#home">হোম</a><a href="#news">স্থানীয় খবর</a><a href="#info">প্রয়োজনীয় তথ্য</a><a href="#contact">যোগাযোগ</a></nav>
-</div></header>
-<main class="wrap" id="home">
-<section class="hero"><h2>আপনার এলাকার খবর, আপনার হাতেই</h2><p>শিবপুর ইউনিয়নের গুরুত্বপূর্ণ খবর, জনসচেতনতামূলক তথ্য, ছবি ও ভিডিও এক জায়গায় তুলে ধরার উন্মুক্ত প্ল্যাটফর্ম।</p><a class="btn" href="#news">সর্বশেষ খবর দেখুন</a></section>
-<div class="notice"><strong>নোটিশ:</strong> এখানে প্রকাশিত তথ্য যাচাই করে প্রকাশ করুন।</div>
-<h2 class="section-title" id="news">স্থানীয় খবর ও আপডেট</h2>
-<div class="grid">
-<article class="card"><span class="tag">স্থানীয় খবর</span><h3>শিবপুরের খবর এখানে প্রকাশিত হবে</h3><p>এই নমুনা লেখার জায়গায় এলাকার যাচাই করা খবর, তারিখ ও সংক্ষিপ্ত বিবরণ যোগ করুন।</p></article>
-<article class="card"><span class="tag">ছবি ও ভিডিও</span><h3>এলাকার ছবি ও ভিডিও</h3><p>অনুষ্ঠান, জনসচেতনতা ও এলাকার কার্যক্রমের ছবি বা ভিডিওর লিংক এখানে দিন।</p></article>
-<article class="card"><span class="tag">জনসচেতনতা</span><h3>গুরুত্বপূর্ণ ঘোষণা</h3><p>জরুরি ঘোষণা ও জনসাধারণের কাজে লাগে এমন তথ্য এখানে প্রকাশ করুন।</p></article>
-</div>
-<h2 class="section-title" id="info">প্রয়োজনীয় তথ্য</h2><div class="grid"><article class="card"><h3>ইউনিয়ন-সংক্রান্ত তথ্য</h3><p>ইউনিয়ন পরিষদের সেবা ও যোগাযোগের যাচাইকৃত তথ্য যোগ করুন।</p></article><article class="card"><h3>জরুরি যোগাযোগ</h3><p>নম্বর প্রকাশের আগে সংশ্লিষ্ট কর্তৃপক্ষের কাছ থেকে যাচাই করুন।</p></article></div>
-<h2 class="section-title" id="contact">যোগাযোগ</h2><div class="card"><p>আপনার এলাকার খবর, ছবি বা ভিডিও পাঠাতে ফেসবুক পেজের সঠিক লিংক যুক্ত করুন।</p><a class="btn" href="https://www.facebook.com/">ফেসবুক পেজ</a></div>
-</main>
-<footer><div class="wrap"><strong>শিবপুর অনলাইন</strong><p>শিবপুর ইউনিয়নের মানুষের জন্য একটি তথ্যভিত্তিক অনলাইন প্ল্যাটফর্ম।</p><p class="small">প্রাথমিক অ্যাপ সংস্করণ। অনলাইনে প্রকাশের পর Chrome থেকে Install app করা যাবে।</p></div></footer>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,"Noto Sans Bengali",sans-serif;background:#f2f6f3;color:#17221c}header{background:linear-gradient(135deg,#075c37,#07945b);color:white;padding:22px 16px}.wrap{max-width:900px;margin:auto}.brand{display:flex;align-items:center;gap:13px}.logo{width:58px;height:58px;border-radius:50%;background:white;color:#087443;display:grid;place-items:center;font-size:27px;font-weight:800}h1{font-size:27px;margin:0}.tag{margin:4px 0 0;color:#e0f2e8}nav{display:flex;gap:9px;flex-wrap:wrap;margin-top:20px}nav a{color:white;text-decoration:none;border:1px solid #ffffff88;border-radius:24px;padding:8px 14px}main{padding:20px 14px}.panel,.post{background:white;border-radius:18px;padding:18px;margin:0 0 16px;box-shadow:0 4px 18px #1231}h2{margin:0 0 14px;font-size:23px}.muted{color:#64736a}input,textarea{width:100%;padding:12px;border:1px solid #ccd8d0;border-radius:10px;font:inherit;margin:6px 0 12px}textarea{min-height:130px}button{border:0;border-radius:10px;padding:11px 16px;font:inherit;font-weight:700;background:#087443;color:white;margin:4px 5px 4px 0}.secondary{background:#e9f2ec;color:#075c37}.danger{background:#b42318}.hidden{display:none!important}.status{font-size:14px;color:#075c37}.post h3{font-size:21px;margin:0 0 8px}.post p{white-space:pre-wrap;line-height:1.7}.post img{width:100%;max-height:380px;object-fit:cover;border-radius:12px}.small{font-size:13px}footer{text-align:center;padding:24px;color:#64736a}
+</style></head><body>
+<header><div class="wrap"><div class="brand"><div class="logo">শি</div><div><h1>শিবপুর অনলাইন</h1><p class="tag">শিবপুর ইউনিয়নের খবর, তথ্য ও জনসাধারণের কথা</p></div></div><nav><a href="#home">হোম</a><a href="#news">স্থানীয় খবর</a><a href="#admin">অ্যাডমিন</a></nav></div></header>
+<main class="wrap" id="home"><section class="panel"><h2>আপনার এলাকার খবর, আপনার হাতেই</h2><p class="muted">শিবপুর ইউনিয়নের গুরুত্বপূর্ণ খবর, জনসচেতনতামূলক তথ্য ও আপডেট এক জায়গায়।</p></section>
+<section id="admin" class="panel"><h2>অ্যাডমিন প্যানেল</h2><div id="loginBox"><p class="muted">শুধু অনুমোদিত অ্যাডমিন লগইন করতে পারবেন।</p><label>ইমেইল</label><input id="email" type="email" placeholder="অ্যাডমিন ইমেইল"><label>পাসওয়ার্ড</label><input id="password" type="password" placeholder="পাসওয়ার্ড"><button id="loginBtn">লগইন</button><p id="loginStatus" class="status"></p></div>
+<div id="editorBox" class="hidden"><p class="status">অ্যাডমিন হিসেবে লগইন করেছেন।</p><h3 id="formTitle">নতুন খবর প্রকাশ করুন</h3><label>খবরের শিরোনাম</label><input id="postTitle" maxlength="160" placeholder="শিরোনাম"><label>খবরের বিস্তারিত</label><textarea id="postBody" placeholder="খবরের বিস্তারিত লিখুন"></textarea><label>ছবির লিংক (ঐচ্ছিক)</label><input id="imageUrl" type="url" placeholder="https://..."><label>ভিডিওর লিংক (ঐচ্ছিক)</label><input id="videoUrl" type="url" placeholder="https://..."><button id="saveBtn">প্রকাশ করুন</button><button id="cancelBtn" class="secondary hidden">এডিট বাতিল</button><button id="logoutBtn" class="secondary">লগআউট</button><p id="saveStatus" class="status"></p></div></section>
+<section id="news"><h2>স্থানীয় খবর ও আপডেট</h2><div id="posts"><p class="muted">খবর লোড হচ্ছে...</p></div></section></main><footer>শিবপুর অনলাইন | শিবপুর ইউনিয়নের মানুষের জন্য একটি তথ্যভিত্তিক অনলাইন প্ল্যাটফর্ম</footer>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script><script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script><script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
 <script>
-if ("serviceWorker" in navigator) { window.addEventListener("load", () => navigator.serviceWorker.register("./sw.js").catch(()=>{})); }
-</script>
-</body></html>
+const firebaseConfig={apiKey:"AIzaSyDKyHrrTx5Tk1f_UOs72S92VL6fvAWKkIU",authDomain:"shibpur-election-manager.firebaseapp.com",projectId:"shibpur-election-manager",storageBucket:"shibpur-election-manager.firebasestorage.app",messagingSenderId:"497244554155",appId:"1:497244554155:web:3c6befdce1bd5d350788ee",measurementId:"G-XT808QR97J"};
+// Firebase-এ তৈরি করা অ্যাডমিন ইমেইলটি নিচে বসান।
+const ADMIN_EMAIL="tsmultimediasystemem@gmail.com";
+firebase.initializeApp(firebaseConfig);const auth=firebase.auth(),db=firebase.firestore();const $=id=>document.getElementById(id);let editingId=null;
+function esc(s=""){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+function urlOK(s){try{return ["https:","http:"].includes(new URL(s).protocol)}catch(e){return false}}
+function isAdmin(u){return !!u&&u.email&&u.email.toLowerCase()===ADMIN_EMAIL.toLowerCase()}
+auth.onAuthStateChanged(u=>{$("loginBox").classList.toggle("hidden",isAdmin(u));$("editorBox").classList.toggle("hidden",!isAdmin(u));if(u&&!isAdmin(u)){auth.signOut();$("loginStatus").textContent="এই ইমেইলটি অ্যাডমিন হিসেবে অনুমোদিত নয়।"}loadPosts()});
+$("loginBtn").onclick=async()=>{ $("loginStatus").textContent="লগইন হচ্ছে...";try{await auth.signInWithEmailAndPassword($("email").value.trim(),$("password").value)}catch(e){$("loginStatus").textContent="লগইন হয়নি: "+e.message}};
+$("logoutBtn").onclick=()=>auth.signOut();
+function clearForm(){editingId=null;["postTitle","postBody","imageUrl","videoUrl"].forEach(x=>$(x).value="");$("formTitle").textContent="নতুন খবর প্রকাশ করুন";$("saveBtn").textContent="প্রকাশ করুন";$("cancelBtn").classList.add("hidden")}
+$("cancelBtn").onclick=clearForm;
+$("saveBtn").onclick=async()=>{if(!isAdmin(auth.currentUser)){alert("আগে অ্যাডমিন হিসেবে লগইন করুন");return}const title=$("postTitle").value.trim(),body=$("postBody").value.trim(),imageUrl=$("imageUrl").value.trim(),videoUrl=$("videoUrl").value.trim();if(!title||!body){$("saveStatus").textContent="শিরোনাম ও বিস্তারিত লিখুন";return}if((imageUrl&&!urlOK(imageUrl))||(videoUrl&&!urlOK(videoUrl))){$("saveStatus").textContent="ছবি/ভিডিওর সঠিক http বা https লিংক দিন";return}$("saveBtn").disabled=true;$("saveStatus").textContent="সেভ হচ্ছে...";const data={title,body,imageUrl,videoUrl,updatedAt:firebase.firestore.FieldValue.serverTimestamp()};try{if(editingId)await db.collection("posts").doc(editingId).update(data);else{data.createdAt=firebase.firestore.FieldValue.serverTimestamp();await db.collection("posts").add(data)}$("saveStatus").textContent="সফলভাবে প্রকাশ হয়েছে";clearForm();loadPosts()}catch(e){$("saveStatus").textContent="সমস্যা: "+e.message}$("saveBtn").disabled=false};
+async function loadPosts(){try{const snap=await db.collection("posts").orderBy("createdAt","desc").get();$("posts").innerHTML="";if(snap.empty){$("posts").innerHTML='<div class="panel muted">এখনো কোনো খবর প্রকাশ করা হয়নি।</div>';return}snap.forEach(doc=>{const p=doc.data(),el=document.createElement("article");el.className="post";let img=p.imageUrl&&urlOK(p.imageUrl)?'<img src="'+esc(p.imageUrl)+'" alt="খবরের ছবি">':"";let vid=p.videoUrl&&urlOK(p.videoUrl)?'<p><a href="'+esc(p.videoUrl)+'" target="_blank" rel="noopener">ভিডিও দেখুন</a></p>':"";el.innerHTML="<h3>"+esc(p.title)+"</h3><p>"+esc(p.body)+"</p>"+img+vid+'<p class="small muted">শিবপুর অনলাইন</p>';if(isAdmin(auth.currentUser)){const e=document.createElement("button");e.className="secondary";e.textContent="এডিট";e.onclick=()=>{$("postTitle").value=p.title||"";$("postBody").value=p.body||"";$("imageUrl").value=p.imageUrl||"";$("videoUrl").value=p.videoUrl||"";editingId=doc.id;$("formTitle").textContent="খবর এডিট করুন";$("saveBtn").textContent="পরিবর্তন সেভ করুন";$("cancelBtn").classList.remove("hidden");$("admin").scrollIntoView({behavior:"smooth"})};const d=document.createElement("button");d.className="danger";d.textContent="ডিলিট";d.onclick=async()=>{if(confirm("এই পোস্টটি মুছে ফেলবেন?")){await db.collection("posts").doc(doc.id).delete();loadPosts()}};el.append(e,d)}$("posts").append(el)})}catch(e){$("posts").innerHTML='<div class="panel">খবর লোড হয়নি। Firebase Firestore ও Rules পরীক্ষা করুন।<p class="small">'+esc(e.message)+'</p></div>'}}
+db.collection("posts").onSnapshot(loadPosts,loadPosts);
+</script></body></html>
