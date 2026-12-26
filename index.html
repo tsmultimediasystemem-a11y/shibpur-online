@@ -1,16 +1,115 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="bn">
 <head>
-<meta charset="utf-8">
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#087443">
-<meta name="description" content="শিবপুর ইউনিয়নের খবর, তথ্য ও জনসাধারণের কথা">
-<link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" href="icons/icon-192.png">
 <title>শিবপুর অনলাইন</title>
 <style>
-:root{--green:#087443;--ink:#17221c;--muted:#64736a;--paper:#f4f7f5}
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,"Noto Sans Bengali",sans-serif;background:var(--paper);color:var(--ink);line-height:1.6}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,"Noto Sans Bengali",sans-serif;background:#f2f6f3;color:#17221c}
+header{background:linear-gradient(135deg,#075c37,#07945b);color:white;padding:28px 18px}
+.wrap{max-width:900px;margin:auto}
+.brand{display:flex;align-items:center;gap:15px}
+.logo{width:65px;height:65px;border-radius:50%;background:white;color:#087443;display:grid;place-items:center;font-size:30px;font-weight:bold}
+h1{font-size:30px;margin:0}
+header p{margin:5px 0;color:#e0f5e9}
+nav{display:flex;gap:10px;flex-wrap:wrap;margin-top:25px}
+nav a{color:white;text-decoration:none;border:1px solid #ffffff80;padding:9px 16px;border-radius:25px}
+main{padding:22px 15px}
+.hero,.card,.notice{background:white;border-radius:20px;padding:23px;margin-bottom:18px}
+.hero h2{font-size:27px;margin:0 0 12px}
+.hero p{color:#68746c;line-height:1.9}
+.btn{display:inline-block;background:#087443;color:white;text-decoration:none;padding:12px 20px;border-radius:10px}
+.notice{background:#fff8e8;border-left:5px solid #e0aa32;border-radius:10px}
+h2.section{font-size:23px;margin:30px 0 15px}
+.card h3{margin:0 0 8px;font-size:19px}
+.card p{color:#68746c;line-height:1.8;margin:0}
+.tag{color:#087443;font-size:13px;font-weight:bold}
+footer{background:#073d29;color:white;text-align:center;padding:30px 15px;line-height:2}
+footer p{margin:5px}
+@media(min-width:650px){.news{display:grid;grid-template-columns:1fr 1fr;gap:15px}.news .card{margin:0}}
+</style>
+</head>
+<body>
+
+<header>
+<div class="wrap">
+<div class="brand">
+<div class="logo">শি</div>
+<div>
+<h1>শিবপুর অনলাইন</h1>
+<p>শিবপুর ইউনিয়নের খবর, তথ্য ও জনসাধারণের কথা</p>
+</div>
+</div>
+<nav>
+<a href="#home">হোম</a>
+<a href="#news">স্থানীয় খবর</a>
+<a href="#info">প্রয়োজনীয় তথ্য</a>
+<a href="#contact">যোগাযোগ</a>
+</nav>
+</div>
+</header>
+
+<main class="wrap" id="home">
+<section class="hero">
+<h2>আপনার এলাকার খবর,<br>আপনার হাতেই</h2>
+<p>শিবপুর ইউনিয়নের গুরুত্বপূর্ণ খবর, জনসচেতনতামূলক তথ্য, ছবি ও ভিডিও এক জায়গায় তুলে ধরার উন্মুক্ত প্ল্যাটফর্ম।</p>
+<a class="btn" href="#news">সর্বশেষ খবর দেখুন</a>
+</section>
+
+<div class="notice">
+<strong>নোটিশ:</strong> এখানে প্রকাশিত তথ্য যাচাই করে প্রকাশ করুন।
+</div>
+
+<h2 class="section" id="news">স্থানীয় খবর ও আপডেট</h2>
+<div class="news">
+<div class="card">
+<span class="tag">স্থানীয় সংবাদ</span>
+<h3>শিবপুর ইউনিয়নের খবর</h3>
+<p>এখানে এলাকার নতুন খবর ও গুরুত্বপূর্ণ আপডেট প্রকাশ করা হবে।</p>
+</div>
+<div class="card">
+<span class="tag">জনসচেতনতা</span>
+<h3>জনসাধারণের তথ্য</h3>
+<p>এলাকার মানুষের প্রয়োজনীয় তথ্য ও সচেতনতামূলক বার্তা।</p>
+</div>
+<div class="card">
+<span class="tag">ছবি ও ভিডিও</span>
+<h3>শিবপুরের বিভিন্ন দৃশ্য</h3>
+<p>এলাকার অনুষ্ঠান, সামাজিক কার্যক্রম ও গুরুত্বপূর্ণ ঘটনার ছবি ও ভিডিও।</p>
+</div>
+<div class="card">
+<span class="tag">বিশেষ প্রতিবেদন</span>
+<h3>মানুষের কথা</h3>
+<p>শিবপুরের মানুষের সমস্যা, সম্ভাবনা ও উন্নয়নের কথা তুলে ধরা হবে।</p>
+</div>
+</div>
+
+<h2 class="section" id="info">প্রয়োজনীয় তথ্য</h2>
+<div class="card">
+<h3>শিবপুর ইউনিয়ন</h3>
+<p>এখানে ইউনিয়নের প্রয়োজনীয় যোগাযোগ, সেবা ও জনসাধারণের তথ্য যুক্ত করা যাবে।</p>
+</div>
+
+<h2 class="section" id="contact">যোগাযোগ</h2>
+<div class="card">
+<h3>আপনার খবর আমাদের জানান</h3>
+<p>এলাকার কোনো গুরুত্বপূর্ণ ঘটনা, ছবি বা ভিডিও থাকলে পেজের মাধ্যমে যোগাযোগ করুন।</p>
+<p style="margin-top:15px">ফেসবুক পেজের লিংক এখানে যুক্ত করুন।</p>
+</div>
+</main>
+
+<footer>
+<strong>শিবপুর অনলাইন</strong>
+<p>শিবপুর ইউনিয়নের খবর, তথ্য ও জনসাধারণের কথা</p>
+<p>© ২০২৬ শিবপুর অনলাইন</p>
+</footer>
+
+</body>
+</html>
+,"Noto Sans Bengali",sans-serif;background:var(--paper);color:var(--ink);line-height:1.6}
 header{background:linear-gradient(120deg,#075b37,#0b8b52);color:#fff;padding:22px 16px 18px}
 .wrap{max-width:960px;margin:auto;padding:0 15px}.top{display:flex;align-items:center;gap:12px}
 .mark{width:48px;height:48px;border-radius:50%;background:#fff;color:var(--green);display:grid;place-items:center;font-size:25px;font-weight:800;border:3px solid #e8f5ed}
