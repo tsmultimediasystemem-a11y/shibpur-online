@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "শিবপুর অনলাইন",
+  "short_name": "শিবপুর অনলাইন",
+  "description": "শিবপুর ইউনিয়নের খবর, তথ্য ও জনসাধারণের কথা",
+  "lang": "bn",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f7f5",
+  "theme_color": "#087443",
+  "icons": [
+    {"src":"icons/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"icons/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"}
+  ]
+}
